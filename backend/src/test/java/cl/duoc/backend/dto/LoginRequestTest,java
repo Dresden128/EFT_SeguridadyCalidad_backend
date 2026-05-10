@@ -1,0 +1,17 @@
+package cl.duoc.backend.dto;
+
+import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.*;
+
+class LoginRequestTest {
+
+    @Test
+    void testGettersSetters() {
+        LoginRequest request = new LoginRequest();
+        request.setUsername("testuser");
+        request.setPassword("testpass");
+
+        assertEquals("testuser", request.getUsername());
+        assertEquals("testpass", request.getPassword());
+    }
+}
